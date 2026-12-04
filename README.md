@@ -1,5 +1,5 @@
-<h1 heigh="15" width="15">Print("Hello_World")</h1>
-<img width="728" height="455" alt="image" src="https://github.com/user-attachments/assets/d5486afc-74c6-4dae-88f8-60f102043fbd" />
+<h1 heigh="15" width="15" color="light blue">Print("Hello_World")</h1>
+<img width="713" height="455" alt="image" src="https://github.com/user-attachments/assets/d5486afc-74c6-4dae-88f8-60f102043fbd" />
 
 <!--
 **Harinath07-cell/Harinath07-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
