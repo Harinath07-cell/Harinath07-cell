@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+<div align="center"> <img src="./assets/banner.png" alt="banner" width="100%"/>
+> hello, world_
 <!--
 **Harinath07-cell/Harinath07-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
